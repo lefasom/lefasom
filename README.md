@@ -10,10 +10,6 @@
   <a href="https://github.com/lefasom?tab=repositories"><img src="https://img.shields.io/badge/84%20repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/></a>
 </p>
 
-<p align="center">
-  <img src="img/presentacion.jpg" width="400" alt="Presentación"/>
-</p>
-
 ---
 
 ## 🇦🇷 Sobre mí
