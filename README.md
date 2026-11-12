@@ -10,6 +10,10 @@
   <a href="https://github.com/lefasom?tab=repositories"><img src="https://img.shields.io/badge/84%20repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/></a>
 </p>
 
+<p align="center">
+  <img src="img/presentacion.jpg" width="400" alt="Presentación"/>
+</p>
+
 ---
 
 ## 🇦🇷 Sobre mí
@@ -107,66 +111,125 @@ También · Also: Zustand, AsyncStorage, WebView, expo-print (HTML → PDF), Aut
 ## 🚀 Proyectos destacados · Featured projects
 
 ### 📄 CV Belgrano — app Android · Android app
-**ES:** Es una app para crear CVs a partir de 77 diseños en HTML y exportarlos a PDF. Funciona sin conexión: los datos quedan en el teléfono. Está en español, inglés y portugués, y cada pantalla tiene una versión accesible para TalkBack. Usa Firebase para métricas, un chat de ayuda, encuestas y un control de versiones que bloquea las versiones viejas.
-**EN:** An app for creating CVs from 77 HTML designs and exporting them as PDF. It works offline, with all data kept on the phone. It's available in Spanish, English and Portuguese, and every screen has an accessible version for TalkBack. It uses Firebase for metrics, a help chat, surveys and version control that blocks outdated versions.
+<table>
+  <tr>
+    <td width="50%">
+      <a href="mailto:lfsombra93@gmail.com?subject=APK%20CV%20Belgrano">
+        <img src="img/cv-belgrano.svg" width="100%" alt="CV Belgrano"/>
+      </a>
+    </td>
+    <td>
+      <p><b>ES:</b> Es una app para crear CVs a partir de 77 diseños en HTML y exportarlos a PDF. Funciona sin conexión, está en español, inglés y portugués, y tiene una versión accesible para TalkBack en cada pantalla. Usa Firebase para métricas, chat de ayuda y control de versiones.</p>
+      <p><b>EN:</b> An app for creating CVs from 77 HTML designs and exporting them as PDF. It works offline, comes in Spanish, English and Portuguese, and every screen has an accessible TalkBack version. It uses Firebase for metrics, a help chat and version control.</p>
+      <p>🔒 El código es privado: pedime el APK a <b>lfsombra93@gmail.com</b> · Private code: email me for the APK.</p>
+      <!-- LINK CV BELGRANO: cuando haya Play Store o landing, agregar el botón acá -->
+      <p>
+        <a href="mailto:lfsombra93@gmail.com?subject=APK%20CV%20Belgrano"><img src="https://img.shields.io/badge/Pedir%20APK-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+        <a href="https://github.com/lefasom/dashboard-cv-maestra"><img src="https://img.shields.io/badge/DASHBOARD-ff9?style=for-the-badge&logo=github&logoColor=black"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-`React Native` `Expo SDK 54` `expo-router` `TypeScript` `Zustand` `Firebase` `EAS Build`
-
-🔒 **ES:** El código es privado. Si querés probar la app, pedime el APK por correo a **lfsombra93@gmail.com**.
-🔒 **EN:** The source code is private. If you'd like to try the app, email me at **lfsombra93@gmail.com** for the APK.
-
-<!-- LINK CV BELGRANO: cuando esté en Play Store o en la landing, agregar acá un botón, por ejemplo:
-<a href="PEGAR_LINK_ACÁ"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a>
--->
-<a href="mailto:lfsombra93@gmail.com?subject=APK%20CV%20Belgrano"><img src="https://img.shields.io/badge/Pedir%20APK%20·%20Request%20APK-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Pedir APK"/></a>
-<a href="https://github.com/lefasom/dashboard-cv-maestra"><img src="https://img.shields.io/badge/Dashboard-181717?style=flat-square&logo=github" alt="Dashboard"/></a>
-
-### 🌡️ Sistema IoT de temperatura · IoT temperature system
-**ES:** Mide y controla la temperatura con un ESP32. Los datos viajan en tiempo real por WebSocket hasta un backend en Node.js, una app en React Native y un frontend web, con Firebase y Docker.
-**EN:** Measures and controls temperature with an ESP32. Data travels in real time over WebSocket to a Node.js backend, a React Native app and a web frontend, with Firebase and Docker.
-
-<a href="https://github.com/lefasom/Proyecto-IoT-backend"><img src="https://img.shields.io/badge/Backend-181717?style=flat-square&logo=github" alt="Backend"/></a>
-<a href="https://github.com/lefasom/Proyecto-IoT-APK"><img src="https://img.shields.io/badge/App-181717?style=flat-square&logo=github" alt="App"/></a>
-<a href="https://github.com/lefasom/Proyecto-IoT-frontend"><img src="https://img.shields.io/badge/Frontend-181717?style=flat-square&logo=github" alt="Frontend"/></a>
-<a href="https://github.com/lefasom/Proyecto-IoT-esp32"><img src="https://img.shields.io/badge/ESP32-181717?style=flat-square&logo=github" alt="ESP32"/></a>
-
-### 🔐 Lector de huellas ESP32 · ESP32 fingerprint reader
-**ES:** Detecta huellas digitales con un sensor R307 y registra los datos en Firebase.
-**EN:** Detects fingerprints with an R307 sensor and records the data in Firebase.
-<a href="https://github.com/lefasom/ESP32-R307"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github" alt="Repo"/></a>
-
-### 🥬 La Serafina
-**ES:** Es el sitio de una verdulería. El dueño gestiona el inventario con login, y el estado se maneja con Redux.
-**EN:** A website for a greengrocer. The owner manages inventory behind a login, and state is handled with Redux.
-`Next.js` `Redux` `Firebase`
-<a href="https://serafinamarket.vercel.app"><img src="https://img.shields.io/badge/Demo-000?style=flat-square&logo=vercel" alt="Demo"/></a>
-<a href="https://github.com/lefasom/serafinamarket"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github" alt="Repo"/></a>
-
-### 💬 Chatea
-**ES:** Es una red social con mensajería, grupos, autenticación JWT y WebSockets.
-**EN:** A social network with messaging, groups, JWT authentication and WebSockets.
-`Vue` `Vuex` `Node.js` `Firebase` `MongoDB`
-<a href="https://front-chatea.vercel.app"><img src="https://img.shields.io/badge/Demo-000?style=flat-square&logo=vercel" alt="Demo"/></a>
-<a href="https://github.com/lefasom/chat-vue-firebaseWithPhoto-MongDbUsers-jwt-websocket-httpOnly"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github" alt="Repo"/></a>
-
-### 📸 Blogs of photo
-**ES:** Es una galería de fotos con login por Auth0, favoritos, "me gusta" y categorías.
-**EN:** A photo gallery with Auth0 login, favorites, likes and categories.
-`Next.js` `Auth0`
-<a href="https://blogs-of-photo-git-main-lefasom.vercel.app"><img src="https://img.shields.io/badge/Demo-000?style=flat-square&logo=vercel" alt="Demo"/></a>
-<a href="https://github.com/lefasom/blogs-of-photo"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github" alt="Repo"/></a>
-
-### 🛒 Viking Store
-**ES:** Es un catálogo de productos que se administra desde un CMS.
-**EN:** A product catalog managed from a CMS.
-<a href="https://viking-woad.vercel.app"><img src="https://img.shields.io/badge/Demo-000?style=flat-square&logo=vercel" alt="Demo"/></a>
-<a href="https://github.com/lefasom/viking"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github" alt="Repo"/></a>
+---
 
 ### 🧰 My tools
-**ES:** Es mi agenda web con las herramientas que uso a diario como programador.
-**EN:** My web directory of the tools I use every day as a developer.
-<a href="https://agenda-web-ochre.vercel.app"><img src="https://img.shields.io/badge/Demo-000?style=flat-square&logo=vercel" alt="Demo"/></a>
-<a href="https://github.com/lefasom/agenda-web"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github" alt="Repo"/></a>
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://agenda-web-ochre.vercel.app">
+        <img src="img/mytools.png" width="100%" alt="My tools"/>
+      </a>
+    </td>
+    <td>
+      <p><b>ES:</b> Este sitio web organiza y agenda herramientas clave que optimizan mi trabajo como programador. Es un espacio para acceder rápido a los recursos que más uso.</p>
+      <p><b>EN:</b> This website organizes the key tools that speed up my work as a developer, so I can get to the resources I use most in one click.</p>
+      <p><a href="https://github.com/lefasom/agenda-web"><img src="https://img.shields.io/badge/FRONT-ff9?style=for-the-badge&logo=github&logoColor=black"/></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📸 Blogs of photo
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://blogs-of-photo-git-main-lefasom.vercel.app">
+        <img src="img/p1.png" width="100%" alt="Blogs of photo"/>
+      </a>
+    </td>
+    <td>
+      <p><b>ES:</b> Es una interfaz simple y bien estructurada con Auth0 en Next.js. Los usuarios entran de forma segura y tienen historial de favoritos, contador de "me gusta" y categorías de archivos.</p>
+      <p><b>EN:</b> A simple, well-structured interface with Auth0 in Next.js. Users sign in securely and get a favorites history, a like counter and file categories.</p>
+      <p><a href="https://github.com/lefasom/blogs-of-photo"><img src="https://img.shields.io/badge/FRONT-ff9?style=for-the-badge&logo=github&logoColor=black"/></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🥬 La Serafina
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://serafinamarket.vercel.app">
+        <img src="img/serafina.png" width="100%" alt="La Serafina"/>
+      </a>
+    </td>
+    <td>
+      <p><b>ES:</b> Es el sitio de una verdulería hecho con Next.js y Firebase. El dueño gestiona el inventario con un login sencillo, y el estado centralizado con Redux mantiene los datos actualizados en tiempo real.</p>
+      <p><b>EN:</b> A greengrocer's website built with Next.js and Firebase. The owner manages inventory through a simple login, and centralized Redux state keeps the data updated in real time.</p>
+      <p><a href="https://github.com/lefasom/la-serafina-2.0"><img src="https://img.shields.io/badge/FRONT-80ffaa?style=for-the-badge&logo=github&logoColor=black"/></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 💬 Chatea
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://front-chatea.vercel.app">
+        <img src="img/redsocial.png" width="100%" alt="Chatea"/>
+      </a>
+    </td>
+    <td>
+      <p><b>ES:</b> Es una red social hecha con Vue, Vuex, Node.js, Firebase y MongoDB. Tiene mensajería, grupos y autenticación para gestionar el perfil.</p>
+      <p><b>EN:</b> A social network built with Vue, Vuex, Node.js, Firebase and MongoDB. It has messaging, groups and authentication for managing profiles.</p>
+      <p>
+        <a href="https://github.com/lefasom/front-chatea"><img src="https://img.shields.io/badge/FRONT-ff9?style=for-the-badge&logo=github&logoColor=black"/></a>
+        <a href="https://github.com/lefasom/back-chatea"><img src="https://img.shields.io/badge/-BACK-green?style=for-the-badge&color=fbfc40"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛒 Viking Store
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://viking-woad.vercel.app">
+        <img src="img/viking.png" width="100%" alt="Viking Store"/>
+      </a>
+    </td>
+    <td>
+      <p><b>ES:</b> Es una plataforma para explorar los productos más recientes del mercado de forma ordenada. El administrador gestiona productos y contenido desde un CMS.</p>
+      <p><b>EN:</b> A platform for browsing the latest products on the market in an organized way. The admin manages products and content from a CMS.</p>
+      <p><a href="https://github.com/lefasom/viking"><img src="https://img.shields.io/badge/FRONT-ff9?style=for-the-badge&logo=github&logoColor=black"/></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🌡️ IoT y ESP32 · IoT & ESP32
+- **Sistema IoT de temperatura · IoT temperature system:** ESP32 + Node.js + React Native + Firebase + Docker, en tiempo real por WebSocket · real time over WebSocket.
+  [Backend](https://github.com/lefasom/Proyecto-IoT-backend) · [App](https://github.com/lefasom/Proyecto-IoT-APK) · [Frontend](https://github.com/lefasom/Proyecto-IoT-frontend) · [ESP32](https://github.com/lefasom/Proyecto-IoT-esp32)
+- **Lector de huellas · Fingerprint reader:** sensor R307 + Firebase · R307 sensor + Firebase. [ESP32-R307](https://github.com/lefasom/ESP32-R307)
 
 ### 🧪 Más · More
 - **NestJS + Prisma + React** con PostgreSQL y SQLite · with PostgreSQL and SQLite: [nestjs-prisma-reactjs-postgresql](https://github.com/lefasom/nestjs-prisma-reactjs-postgresql)
