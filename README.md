@@ -103,6 +103,25 @@ También · Also: Zustand, AsyncStorage, WebView, expo-print (HTML → PDF), Aut
 
 ---
 
+## 💼 Experiencia · Experience
+
+### 🏥 FULLMED — Freelance · junio 2025 – actualidad · June 2025 – present
+
+**ES:** Sistema de impresión de brazaletes de identificación para hospitales (adulto, pediátrico y maternidad, con el brazalete doble para bebé y madre). Definí la estrategia de ingeniería en colaboración con Nahuel Leonardo Pereyra y escribí el código de la aplicación: app de escritorio en Python con Tkinter, licencias atadas al equipo y datos en Firebase (Firebase Admin). También hice la app para administrar las licencias. La integración con las impresoras Zebra (el puente en ZPL), el manejo de las impresoras y el manual de uso fueron trabajo de Nahuel Leonardo Pereyra. El sistema se lanzó en agosto de 2025 y se implementó en 8 hospitales públicos de Mendoza.
+
+**EN:** A system for printing patient identification wristbands for hospitals (adult, pediatric and maternity, including the double wristband for baby and mother). I defined the engineering strategy together with Nahuel Leonardo Pereyra and wrote the application code: a Python desktop app built with Tkinter, licenses tied to each machine and data in Firebase (Firebase Admin). I also built the app for managing the licenses. The Zebra printer integration (the ZPL bridge), printer handling and the user manual were Nahuel Leonardo Pereyra's work. The system launched in August 2025 and has been deployed in 8 public hospitals in Mendoza, Argentina.
+
+🔒 El código es privado · Private code. Más detalle en · More details on <a href="https://www.linkedin.com/in/leonardo-sombra">LinkedIn</a>.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tkinter-555555?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Firebase%20Admin-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+  <a href="https://www.linkedin.com/in/leonardo-sombra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+</p>
+
+---
+
 ## 🚀 Proyectos destacados · Featured projects
 
 ### 📄 CV Belgrano — app Android · Android app
