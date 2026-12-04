@@ -105,7 +105,7 @@ También · Also: Zustand, AsyncStorage, WebView, expo-print (HTML → PDF), Aut
 
 ## 💼 Experiencia · Experience
 
-### 🏥 FULLMED — Freelance · junio 2025 – actualidad · June 2025 – present
+### 🏥 FULLMED — Freelance · junio – octubre 2025 · June – October 2025
 
 **ES:** Sistema de impresión de brazaletes de identificación para hospitales (adulto, pediátrico y maternidad, con el brazalete doble para bebé y madre). Definí la estrategia de ingeniería en colaboración con Nahuel Leonardo Pereyra y escribí el código de la aplicación: app de escritorio en Python con Tkinter, licencias atadas al equipo y datos en Firebase (Firebase Admin). También hice la app para administrar las licencias. La integración con las impresoras Zebra (el puente en ZPL), el manejo de las impresoras y el manual de uso fueron trabajo de Nahuel Leonardo Pereyra. El sistema se lanzó en agosto de 2025 y se implementó en 8 hospitales públicos de Mendoza.
 
