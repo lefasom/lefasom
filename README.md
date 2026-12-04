@@ -15,7 +15,7 @@
 
 Soy estudiante de ingeniería y desarrollador de software. Construyo productos completos, de punta a punta: apps móviles publicables, frontends web, APIs y sistemas IoT con hardware real.
 
-- 📱 Hoy estoy desarrollando **CV Belgrano**, una app Android para crear currículums y exportarlos a PDF. Funciona sin conexión, está en tres idiomas y tiene un modo accesible pensado para lectores de pantalla.
+- 📱 Hoy estoy desarrollando **CV Belgrano**, una app Android para crear currículums y cartas de presentación y descargarlos en PDF o Word. Funciona sin conexión, está en tres idiomas y tiene un modo accesible pensado para lectores de pantalla.
 - 🌡️ Hice un **sistema IoT de monitoreo de temperatura**: ESP32, backend en Node.js, app en React Native, Firebase y Docker, todo comunicado por WebSockets.
 - 🧠 Me gusta aprender tocando todo: Vue, Angular, Svelte, Astro, NestJS, Prisma, Python de escritorio, Unity y más.
 - ♿ Me importa la accesibilidad: diseño interfaces que funcionen bien con TalkBack.
@@ -24,7 +24,7 @@ Soy estudiante de ingeniería y desarrollador de software. Construyo productos c
 
 I'm an engineering student and software developer. I build complete products end to end: shippable mobile apps, web frontends, APIs and IoT systems running on real hardware.
 
-- 📱 I'm currently building **CV Belgrano**, an Android app for creating résumés and exporting them as PDF. It works offline, comes in three languages and has an accessible mode designed for screen readers.
+- 📱 I'm currently building **CV Belgrano**, an Android app for creating résumés and cover letters and downloading them as PDF or Word. It works offline, comes in three languages and has an accessible mode designed for screen readers.
 - 🌡️ I built an **IoT temperature monitoring system**: ESP32, a Node.js backend, a React Native app, Firebase and Docker, all connected over WebSockets.
 - 🧠 I learn by building with everything: Vue, Angular, Svelte, Astro, NestJS, Prisma, Python desktop apps, Unity and more.
 - ♿ I care about accessibility: I design interfaces that work well with TalkBack.
@@ -128,17 +128,17 @@ También · Also: Zustand, AsyncStorage, WebView, expo-print (HTML → PDF), Aut
 <table>
   <tr>
     <td width="50%">
-      <a href="mailto:lfsombra93@gmail.com?subject=APK%20CV%20Belgrano">
+      <a href="https://www.cvbelgrano.com">
         <img src="img/cv-belgrano.svg" width="100%" alt="CV Belgrano"/>
       </a>
     </td>
     <td>
-      <p><b>ES:</b> Es una app para crear CVs a partir de 77 diseños en HTML y exportarlos a PDF. Funciona sin conexión, está en español, inglés y portugués, y tiene una versión accesible para TalkBack en cada pantalla. Usa Firebase para métricas, chat de ayuda y control de versiones.</p>
-      <p><b>EN:</b> An app for creating CVs from 77 HTML designs and exporting them as PDF. It works offline, comes in Spanish, English and Portuguese, and every screen has an accessible TalkBack version. It uses Firebase for metrics, a help chat and version control.</p>
-      <p>🔒 El código es privado: pedime el APK a <b>lfsombra93@gmail.com</b> · Private code: email me for the APK.</p>
-      <!-- LINK CV BELGRANO: cuando haya Play Store o landing, agregar el botón acá -->
+      <p><b>ES:</b> Es una app para crear CVs y cartas de presentación a partir de diseños en HTML, y descargarlos en PDF o en Word. Funciona sin conexión, está en español, inglés y portugués, y tiene una versión accesible para TalkBack en cada pantalla. Usa Firebase para el chat de ayuda, el control de versiones y unas pocas métricas, y Crashlytics para el reporte de errores.</p>
+      <p><b>EN:</b> An app for creating CVs and cover letters from HTML designs, and downloading them as PDF or Word. It works offline, comes in Spanish, English and Portuguese, and every screen has an accessible TalkBack version. It uses Firebase for a help chat, version control and a few metrics, and Crashlytics for error reporting.</p>
+      <p>🔒 El código es privado. Muy pronto en Google Play · Private code. Coming soon to Google Play.</p>
+      <!-- CV BELGRANO: el día que esté en Play, sumar acá el botón de Google Play -->
       <p>
-        <a href="mailto:lfsombra93@gmail.com?subject=APK%20CV%20Belgrano"><img src="https://img.shields.io/badge/Pedir%20APK-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+        <a href="https://www.cvbelgrano.com"><img src="https://img.shields.io/badge/cvbelgrano.com-0B1220?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
         <a href="https://github.com/lefasom/dashboard-cv-maestra"><img src="https://img.shields.io/badge/DASHBOARD-ff9?style=for-the-badge&logo=github&logoColor=black"/></a>
       </p>
     </td>
